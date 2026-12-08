@@ -127,15 +127,16 @@
         body: formData,
         headers: { Accept: 'application/json' }
       });
-      const result = await response.json().catch(() => ({}));
+      const result = await response.json().catch(() => null);
 
-      if (!response.ok || result.ok === false) {
+      if (!response.ok || !result || result.ok === false || result.errors || (result.ok !== true && !result.next)) {
         if (response.status === 429) throw new Error('rate-limit');
         throw new Error('not-accepted');
       }
 
       form.reset();
       selectRequestedSystem();
+      if (requestedCrop && cropField) cropField.value = requestedCrop.trim().slice(0, 120);
       setStatus('Thank you. Your enquiry was accepted by our form service. We will review your project details and reply by email.', 'success');
       if (typeof window.gtag === 'function') {
         window.gtag('event', 'generate_lead', { lead_source: 'website_form', product_interest: selectedSystem });
@@ -165,8 +166,14 @@
         buildBrief()
       ].join('\n');
       const url = 'https://wa.me/8618718396182?text=' + encodeURIComponent(message);
-      const tab = window.open(url, '_blank', 'noopener,noreferrer');
-      if (!tab) window.location.href = url;
+      const link = document.createElement('a');
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.click();
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'conversion', { send_to: 'AW-660419585/FynhCPfTxs8cEIHo9LoC' });
+      }
       setStatus('WhatsApp is opening with your project details. Please press Send in WhatsApp to deliver your enquiry.', 'info');
     });
   }

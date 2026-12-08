@@ -224,4 +224,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.growspecbio.com/products/modular-strawberry-farm/</loc>
+    <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/modular-strawberry-room-concept.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/commercial-strawberry-rack-layout.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/multi-tier-strawberry-rack-design.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/strawberry-growing-room-engineering.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/strawberry-fertigation-system-design.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/strawberry-plant-development.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/strawberry-rack-led-lighting.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/strawberry-flowering-fruiting-detail.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/strawberry-fruiting-rack-illustration.webp</image:loc></image:image>
+  </url>
 </urlset>
