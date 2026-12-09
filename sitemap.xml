@@ -236,4 +236,7 @@
     <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/strawberry-flowering-fruiting-detail.webp</image:loc></image:image>
     <image:image><image:loc>https://www.growspecbio.com/images/products/modular-strawberry/strawberry-fruiting-rack-illustration.webp</image:loc></image:image>
   </url>
+  <url><loc>https://www.growspecbio.com/products/leafy-greens-container-farm/</loc><image:image><image:loc>https://www.growspecbio.com/images/products/biocube-container/biocube-container-leafy-green-crop-canopy-led-growing-real-photo.webp</image:loc></image:image></url>
+  <url><loc>https://www.growspecbio.com/guides/start-container-farming-business/</loc><image:image><image:loc>https://www.growspecbio.com/images/products/biocube-container/biocube-container-vertical-farming-system-open-door-hero.webp</image:loc></image:image></url>
+  <url><loc>https://www.growspecbio.com/guides/container-farm-manufacturing/</loc><image:image><image:loc>https://www.growspecbio.com/images/company/container-assembly-user.webp</image:loc></image:image></url>
 </urlset>
