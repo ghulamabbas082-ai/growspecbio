@@ -105,7 +105,7 @@ gtag('event', 'conversion', {'send_to': 'AW-660419585/FynhCPfTxs8cEIHo9LoC'});
 </div>
 <div class="input-group">
 <label>Cycle (days)</label>
-<input id="cycleDays" max="365" min="1" oninput="calcUpdate('growCycleDays', this.value)" type="number" value="20"/>
+<input id="cycleDays" max="365" min="1" oninput="calcUpdate('cycleDays', this.value)" type="number" value="20"/>
 </div>
 <div class="input-group">
 <label>Yield (kg)</label>
@@ -132,15 +132,15 @@ gtag('event', 'conversion', {'send_to': 'AW-660419585/FynhCPfTxs8cEIHo9LoC'});
 <div class="grid-3-cols" style="margin-bottom:4px;">
 <div class="input-group">
 <label>Power (W)</label>
-<div class="input-wrap"><input id="powerDemand" oninput="calcUpdate('powerDemandPerUnit', this.value)" type="number" value="988"/><span class="input-unit">W</span></div>
+<div class="input-wrap"><input id="powerDemand" oninput="calcUpdate('powerDemand', this.value)" type="number" value="988"/><span class="input-unit">W</span></div>
 </div>
 <div class="input-group">
 <label>Hours</label>
-<div class="input-wrap"><input id="opHours" max="24" min="1" oninput="calcUpdate('dailyOperatingHours', this.value)" type="number" value="18"/><span class="input-unit">h</span></div>
+<div class="input-wrap"><input id="opHours" max="24" min="1" oninput="calcUpdate('opHours', this.value)" type="number" value="18"/><span class="input-unit">h</span></div>
 </div>
 <div class="input-group">
 <label>Elec / kWh</label>
-<div class="input-wrap"><input id="elecRate" oninput="calcUpdate('electricityRatePerKwh', this.value)" step="0.001" type="number" value="0.34"/><span class="input-unit" id="elecUnit">GBP</span></div>
+<div class="input-wrap"><input id="elecRate" oninput="calcUpdate('elecRate', this.value)" step="0.001" type="number" value="0.34"/><span class="input-unit" id="elecUnit">GBP</span></div>
 </div>
 </div>
 <div class="section-divider">
@@ -150,11 +150,11 @@ gtag('event', 'conversion', {'send_to': 'AW-660419585/FynhCPfTxs8cEIHo9LoC'});
 <div class="grid-2-cols" style="margin-bottom:4px;">
 <div class="input-group">
 <label>Water (L/day)</label>
-<div class="input-wrap"><input id="waterUse" oninput="calcUpdate('dailyWaterConsumption', this.value)" step="0.1" type="number" value="8"/><span class="input-unit">L</span></div>
+<div class="input-wrap"><input id="waterUse" oninput="calcUpdate('waterUse', this.value)" step="0.1" type="number" value="8"/><span class="input-unit">L</span></div>
 </div>
 <div class="input-group">
 <label>Water / m3</label>
-<div class="input-wrap"><input id="waterRate" oninput="calcUpdate('waterCostPerM3', this.value)" step="0.01" type="number" value="6.80"/><span class="input-unit" id="waterUnit">GBP</span></div>
+<div class="input-wrap"><input id="waterRate" oninput="calcUpdate('waterRate', this.value)" step="0.01" type="number" value="6.80"/><span class="input-unit" id="waterUnit">GBP</span></div>
 </div>
 </div>
 <div class="section-divider">
@@ -164,11 +164,11 @@ gtag('event', 'conversion', {'send_to': 'AW-660419585/FynhCPfTxs8cEIHo9LoC'});
 <div class="grid-2-cols" style="margin-bottom:4px;">
 <div class="input-group">
 <label>Nutrients (L/day)</label>
-<div class="input-wrap"><input id="nutrientUse" oninput="calcUpdate('dailyNutrientConsumption', this.value)" step="0.1" type="number" value="0.5"/><span class="input-unit">L</span></div>
+<div class="input-wrap"><input id="nutrientUse" oninput="calcUpdate('nutrientUse', this.value)" step="0.1" type="number" value="0.5"/><span class="input-unit">L</span></div>
 </div>
 <div class="input-group">
 <label>Nutrient / L</label>
-<div class="input-wrap"><input id="nutrientRate" oninput="calcUpdate('nutrientCostPerLiter', this.value)" step="0.01" type="number" value="3.50"/><span class="input-unit" id="nutrientUnit">GBP</span></div>
+<div class="input-wrap"><input id="nutrientRate" oninput="calcUpdate('nutrientRate', this.value)" step="0.01" type="number" value="3.50"/><span class="input-unit" id="nutrientUnit">GBP</span></div>
 </div>
 </div>
 <div class="section-divider">
@@ -178,15 +178,15 @@ gtag('event', 'conversion', {'send_to': 'AW-660419585/FynhCPfTxs8cEIHo9LoC'});
 <div class="grid-3-cols" style="margin-bottom:4px;">
 <div class="input-group">
 <label>Hours / Day</label>
-<div class="input-wrap"><input id="laborHours" oninput="calcUpdate('laborHoursPerDay', this.value)" step="0.1" type="number" value="1"/><span class="input-unit">h</span></div>
+<div class="input-wrap"><input id="laborHours" oninput="calcUpdate('laborHours', this.value)" step="0.1" type="number" value="1"/><span class="input-unit">h</span></div>
 </div>
 <div class="input-group">
 <label>Rate / Hr</label>
-<div class="input-wrap"><input id="laborRate" oninput="calcUpdate('laborRatePerHour', this.value)" step="0.1" type="number" value="16.50"/><span class="input-unit" id="laborUnit">GBP</span></div>
+<div class="input-wrap"><input id="laborRate" oninput="calcUpdate('laborRate', this.value)" step="0.1" type="number" value="16.50"/><span class="input-unit" id="laborUnit">GBP</span></div>
 </div>
 <div class="input-group">
 <label>Work Days</label>
-<input id="workDays" max="31" min="1" oninput="calcUpdate('workingDaysPerMonth', this.value)" type="number" value="22"/>
+<input id="workDays" max="31" min="1" oninput="calcUpdate('workDays', this.value)" type="number" value="22"/>
 </div>
 </div>
 <div class="section-divider">
@@ -196,19 +196,19 @@ gtag('event', 'conversion', {'send_to': 'AW-660419585/FynhCPfTxs8cEIHo9LoC'});
 <div class="grid-4-cols" style="margin-bottom:12px;">
 <div class="input-group">
 <label>Shipping</label>
-<div class="input-wrap"><input id="shippingCost" oninput="calcUpdate('shippingCost', this.value)" step="10" type="number" value="500"/><span class="input-unit" id="shipUnit">GBP</span></div>
+<div class="input-wrap"><input id="shippingCost" oninput="calcUpdate('shipping', this.value)" step="10" type="number" value="500"/><span class="input-unit" id="shipUnit">GBP</span></div>
 </div>
 <div class="input-group">
 <label>Duty %</label>
-<input id="importDuty" max="100" min="0" oninput="calcUpdate('importDutyPercent', this.value)" type="number" value="0"/>
+<input id="importDuty" max="100" min="0" oninput="calcUpdate('duty', this.value)" type="number" value="0"/>
 </div>
 <div class="input-group">
 <label>VAT/GST %</label>
-<input id="vatRate" max="100" min="0" oninput="calcUpdate('vatPercent', this.value)" type="number" value="20"/>
+<input id="vatRate" max="100" min="0" oninput="calcUpdate('vat', this.value)" type="number" value="20"/>
 </div>
 <div class="input-group">
 <label>Maint %</label>
-<input id="maintRate" max="50" min="0" oninput="calcUpdate('maintenancePercent', this.value)" type="number" value="2"/>
+<input id="maintRate" max="50" min="0" oninput="calcUpdate('maint', this.value)" type="number" value="2"/>
 </div>
 </div>
 <!-- Results -->
@@ -463,7 +463,7 @@ function calcUpdate(key, val) { state[key] = parseFloat(val) || 0; calculate(); 
 function syncInputs() {
   const c = getCountry();
   const ids = {
-    numUnits: 'units', cycleDays: 'cycleDays', yieldPerCycle: 'yieldPerCycle',
+    units: 'numUnits', cycleDays: 'cycleDays', yieldPerCycle: 'yieldPerCycle',
     pricePerKg: 'pricePerKg', unitCost: 'unitCost',
     powerDemand: 'powerDemand', opHours: 'opHours', elecRate: 'elecRate',
     waterUse: 'waterUse', waterRate: 'waterRate',
